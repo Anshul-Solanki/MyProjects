@@ -1,14 +1,12 @@
 Build app using Google AI Studio.
 
-#1. Sample app tutorial on YT - https://www.youtube.com/watch?v=Lnkv0-GLU3w
-The app can be built, and published to Github account, and can be run locally, or shared using a link to the Google Gemini studio as a prototype.
+Build a app and deploy -
+1. **Prompt (Build):** Go to [aistudio.google.com](https://aistudio.google.com), click **Build**, and describe your app in plain English.
+2. **Preview:** Test and tweak your app using the built-in **Live Preview** chat.
+3. **Deploy:** Click **Publish** to get an instant, free live web link hosted on Google Cloud Run.
+4. **Share:** Send the public link to anyone — Google automatically manages the backend and secures your API key.
 
-==================================
+Sample app deployed -
+https://aistudio.google.com/apps?source=user&tag=created-by-you
 
-#1.1. How to store my data securely, any alternate way to deploy to app?
-
-
-=================================
-
-#1.1.1. Explore Google Run
-Is it free?
+#1 Think of a good idea to create an app
